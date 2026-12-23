@@ -1,0 +1,8 @@
+{
+  "artifact": "claw-verifier exercise sample",
+  "generated_at": "2026-12-23T20:15:00Z",
+  "worker_version": "3.834",
+  "settled": 5,
+  "ledger_seq": 853,
+  "quest_004_slots": "46/50"
+}

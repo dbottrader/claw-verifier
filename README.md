@@ -4,6 +4,12 @@ ASIN-HHC is a live blockchain verification **and compensation** system: work is 
 
 **Claw Verifier** is the four-skill OpenClaw crew that ran those checks against our own live system on 2026-12-23. It is free to download, free to run, and free to test. The operator does not grade these runs — the agent's receipts stand on their own, including when they say REFUSAL.
 
+## Start here: The One-Field Refusal
+
+**You do not have to join anything. Run the verifier, witness a REFUSAL, fix one field, get MATCH. If you can reproduce the hash, you can be the payer.**
+
+The `exercise/` folder seeds your first run: a sample artifact that is non-canonical in exactly one field — the `generated_at` timestamp, the same failure class as our crew's real first REFUSAL. You witness it and get a REFUSAL, reproduce the mismatch by hand with the published canonicalization rule, apply the fix and get MATCH, then change the sample's actual content and watch it refuse again — proving the check reads the work, not the cosmetics. Every step ships with its expected output, computed from the real files, so you can confirm your run matches ours before you ever point a skill at the live record.
+
 ## The four skills
 
 - **ledger-watch** — fetches the live public status (https://asin-hhc.org/status.json) and the public ledger head (https://asin-hhc.org/ledger), compares every count against the previous receipt, and cross-checks that the two sources agree. Verdict: AGREE or DISAGREE.
@@ -49,6 +55,7 @@ Two runs are worth more than the rest:
 ## Download
 
 - This repo: https://github.com/dbottrader/claw-verifier
+- First-run exercise: the `exercise/` folder in this repo
 - Demo (the crew's receipts, animated): demo.gif in this repo
 - Project page: https://asin-hhc.org/claw-verifier
 - The system being checked: https://asin-hhc.org — status at https://asin-hhc.org/status.json, ledger at https://asin-hhc.org/ledger
