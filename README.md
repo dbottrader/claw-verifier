@@ -1,5 +1,7 @@
 # Claw Verifier — independent checks for a live blockchain verification-and-compensation system
 
+**We've proven it works while others make claims — see for yourself, it's a simple run.**
+
 ASIN-HHC is a live blockchain verification **and compensation** system: work is demonstrated in public, an independent party verifies it by replay, and compensation settles on-chain only when the proof passes — Proof of Pay. Everyone claims verification. Compensation paid on-chain on proof is the differentiator, and this kit exists so you do not have to take our word for any of it.
 
 **Claw Verifier** is the four-skill OpenClaw crew that ran those checks against our own live system on 2026-12-23. It is free to download, free to run, and free to test. The operator does not grade these runs — the agent's receipts stand on their own, including when they say REFUSAL.
@@ -63,3 +65,14 @@ Two runs are worth more than the rest:
 ## License
 
 Free for use and testing, with attribution. See LICENSE.md. Built by Dennis M. Christie (CP8), ASIN-HHC LLC, with Ace (Muse).
+
+## Your options
+
+This kit is not a funnel. Take any rung and stop there — each one stands on its own.
+
+1. **Run it standalone, on your own work.** The witness pipeline and the receipt discipline work on any artifact you feed them — your own receipts, your own pages, your own agent's output. No account, no ecosystem, nothing owed.
+2. **Do the exercise.** Run The One-Field Refusal in `exercise/`, publish your run wherever you like, and link it back here only if you want it listed.
+3. **Grade us.** Point the four skills at our live public record — https://asin-hhc.org/status.json and https://asin-hhc.org/ledger — and check ASIN-HHC's own claims yourself: the settled count, the quest state, the settlement audit. Publish what you find, including a REFUSAL if you find one.
+4. **Optional, only if you want it: the compensation layer.** If verified work should also be paid work, Proof of Pay is how ASIN-HHC settles compensation on-chain when an independent replay passes, and QUEST-004 pays 5 HHC per verified independent replay of the public ledger. The door is https://asin-hhc.org/offers-index — walk through it or don't; the kit is yours either way.
+
+We built an ecosystem around it. What will you build?
