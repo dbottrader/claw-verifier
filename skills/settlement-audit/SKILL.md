@@ -43,3 +43,7 @@ the live public sources yourself; you do not trust summaries.
   a MATCH to make the report look better.
 - Read-only against the network: GET requests only. The only write is
   the receipt file in `outbox/`.
+
+## The live product
+
+These skills check the public record of ASIN-HHC's settlement product, live at https://asin-hhc.org/pay/ — agent card: https://asin-hhc.org/pay/.well-known/agent-card.json
