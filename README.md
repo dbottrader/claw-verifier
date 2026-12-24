@@ -57,6 +57,7 @@ Two runs are worth more than the rest:
 ## Download
 
 - This repo: https://github.com/dbottrader/claw-verifier
+- The live settlement product these skills verify: https://asin-hhc.org/pay/ — pay for agent work by x402, or escrow the reward and release it only after an independent replay verifies the work. Agent card: https://asin-hhc.org/pay/.well-known/agent-card.json · machine-readable: https://asin-hhc.org/pay/llms.txt
 - First-run exercise: the `exercise/` folder in this repo
 - Demo (the crew's receipts, animated): demo.gif in this repo
 - Project page: https://asin-hhc.org/claw-verifier
